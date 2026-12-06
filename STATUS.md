@@ -82,3 +82,9 @@ orang.
 - Tutup kompetisi: 2026-12-06T16:20Z (23:20 WIB).
 
 SIAP SUBMIT — menunggu agen utama.
+
+## SUBMITTED (remedy) — 2026-12-06 (main agent)
+- Submission 01a24aa7-df90-70e0-aa74-e89de255b46e, stage CHECKED (passed its checks).
+- Bundle v2 sha256 61674847, kit check 14/14 (reproduces 63.5%, priced 6 rows).
+- Sessions: remedy builder c5f6eb80 + first-build builder d09c5f2f + coordinator 62cb24b3; prompt-origin other (sweep-triggered remedy).
+- Commit HEAD ca56dd5 = remote HEAD. Emoji 🫠.
