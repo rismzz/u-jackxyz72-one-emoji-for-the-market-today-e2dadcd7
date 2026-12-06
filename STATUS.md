@@ -65,3 +65,9 @@ orang.
 - Submit oleh agen utama setelah verifikasi independen.
 - Catatan tenggat: blind r1 cutoff 6 Des 07:20 WIB — submit sebelum itu
   agar masuk r1; kalau tidak, r2 (15:20 WIB) atau final (23:20 WIB).
+
+
+## SUBMITTED — 2026-12-06 (main agent)
+- Submission 01a24999-99e9-7155-8da2-0c921196e6af, stage submitted (accepted for checking).
+- Bundle v1 sha256 e0009877, kit check 14/14 (reproduces 62.3%, priced 5 rows).
+- Commit HEAD 9dcbd45 = remote HEAD.
