@@ -1,18 +1,20 @@
 #!/usr/bin/env python3
-"""One Emoji for the Market Today — u-jackxyz72.
+"""One Emoji for the Market Today — u-jackxyz72 (REMEDY entry).
 
 Program ini menulis SATU emoji ke /output/entry.txt: deterministik,
 tanpa network, tanpa randomness, stdlib only.
 
-Emoji: 🩸 (drop of blood).
+Emoji: 🫠 (melting face).
 
-Alasan: 5 Des 2026 pasar crypto berdarah — BTC $42.406 (-16,8% 24j,
-jebol di bawah $45.000), ETH $1.290 (-17,2%). Satu kata yang dipakai
-trader untuk hari seperti ini adalah "bloodbath", dan satu tetes darah
-mengatakannya tanpa satu kata pun. Tajam, lucu-pahit, dan langsung
-terbaca sebagai pasar hari ini — bukan emoji generik seperti 📉 yang
-dipakai semua orang. Tie-break juri: teks lebih kecil dulu — satu
-emoji 4 byte adalah ukuran minimum untuk emoji presentasi penuh.
+Alasan: 6 Des 2026 pasar crypto terus meleleh — BTC ~$41.800, sehari
+setelah jebol di bawah $45.000 (5 Des: $42.406, -16,8% 24j), ETH
+~$1.240. Wajah yang meleleh adalah cara paling jujur menggambarkan
+portofolio hari ini: bukan panik teriak-teriak, cuma... meleleh pelan,
+sedikit demi sedikit, persis seperti chart-nya.
+Emoji ini juga jarang dipakai (Unicode 14.0, 2021), jadi kecil
+kemungkinan sudah dipegang entry lain — entri pertama kami 🩸 mati
+karena duplikat. Tie-break juri: teks lebih kecil dulu — satu emoji
+4 byte adalah ukuran minimum untuk emoji presentasi penuh.
 
 Gate (kit RULES.txt): /output/entry.txt UTF-8, 1-280 karakter, bukan
 hanya whitespace. Entri ini: 1 karakter, 4 byte UTF-8, tepat satu
@@ -21,7 +23,7 @@ emoji, tanpa kata atau karakter lain.
 
 import os
 
-EMOJI = "🩸"
+EMOJI = "🫠"
 
 
 def main() -> None:
